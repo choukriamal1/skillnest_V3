@@ -1,0 +1,28 @@
+# file decrit les services qui doivent travailler ensemble
+
+# volumes conserve les donnees meme apres arret ou suppression du contenaire
+
+services:
+  web:
+    build: .
+    container_name: skillnest-web
+    ports:
+      - "8080:80"
+    volumes:
+      - ./src:/var/www/html
+    depends_on:
+      - db
+  db:
+    image: mysql:8.4
+    container_name: skillnest-v3-db
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+    ports:
+      - "3310:3306"
+    volumes:
+      - skillnest_v2_data:/var/lib/mysql
+      - ./sql/schema.sql:/docker-entrypoint-initdb.d/schema.sql
+      - ./sql/seed.sql:/docker-entrypoint-initdb.d/seed.sql
+
+volumes:
+  skillnest_v3_data:

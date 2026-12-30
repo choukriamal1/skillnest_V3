@@ -38,15 +38,16 @@ CREATE TABLE users (
 );
 
 
-CREATE TABLE lessons (
-    id INT PRIMARY KEY AUTO_INCREMENT,
-    titre VARCHAR(100) NOT NULL,
-    position INT NOT NULL CHECK(position > 0),
-    duree_min INT NOT NULL CHECK(duree_min > 0),
-    course_id INT NOT NULL,
-    UNIQUE(course_id, position),
-    FOREIGN KEY (course_id) REFERENCES courses(id) ON DELETE CASCADE ON UPDATE CASCADE
-);
+-- CREATE TABLE lessons (
+--     id INT PRIMARY KEY AUTO_INCREMENT,
+--     titre VARCHAR(100) NOT NULL,
+--     position INT NOT NULL CHECK(position > 0),
+--     duree_min INT NOT NULL CHECK(duree_min > 0),
+--     course_id INT NOT NULL,
+--     UNIQUE(course_id, position),
+--     FOREIGN KEY (course_id) REFERENCES courses(id) ON DELETE CASCADE ON UPDATE CASCADE
+-- );
+
 CREATE TABLE enrollments (
   id INT PRIMARY KEY AUTO_INCREMENT,
   date_jour DATE NOT NULL DEFAULT (CURRENT_DATE),
@@ -61,10 +62,16 @@ CREATE TABLE enrollments (
 SHOW TABLES;
 DESCRIBE courses;
 DESCRIBE users;
-DESCRIBE lessons;
 DESCRIBE enrollments;
 
 
 -- on delete restrict refuse delete on delete cascade si parent supprimer l enfant aussi se supprime 
 
-
+-- +---------------------+
+-- | Tables_in_skillnest |
+-- +---------------------+
+-- | categories          |
+-- | courses             |
+-- | enrollments         |
+-- | users               |
+-- +---------------------+

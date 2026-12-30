@@ -1,7 +1,7 @@
 # construire l image
-
+# dockerfile choisit la version PHP  
 # image de depart 
-FROM php:8.3-apache
+FROM php:8.4-apache
 # L'image officielle n'a pas le pilote MySQL de PDO : on l'ajoute.
 
 # run execute une commande

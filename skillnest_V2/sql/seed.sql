@@ -64,39 +64,6 @@ INSERT INTO users (nom, email, mot_de_passe, roles) VALUES
 ('Nour', 'nour@gmail.com', 'COLLER_HASH_ICI', 'apprenant');
 
 
-INSERT INTO lessons (titre, position, duree_min, course_id) VALUES
-
--- Cours 1
-('Introduction', 1, 15, 1),
-('Les bases', 2, 25, 1),
-('Exercices pratiques', 3, 30, 1),
-
--- Cours 2
-('Présentation', 1, 10, 2),
-('Les fondamentaux', 2, 20, 2),
-('Application pratique', 3, 35, 2),
-
--- Cours 3
-('Découverte', 1, 15, 3),
-('Concepts principaux', 2, 30, 3),
-('Projet pratique', 3, 40, 3),
-
--- Cours 4
-('Introduction', 1, 20, 4),
-('Apprentissage', 2, 25, 4),
-('Mise en pratique', 3, 35, 4),
-
--- Cours 5
-('Premiers pas', 1, 15, 5),
-('Approfondissement', 2, 30, 5),
-('Exercices', 3, 45, 5),
-
--- Cours 6
-('Présentation générale', 1, 10, 6),
-('Partie avancée', 2, 25, 6),
-('Projet final', 3, 50, 6);
-
-
 INSERT INTO enrollments (user_id, course_id, progression) VALUES
 
 (2, 1, 20),

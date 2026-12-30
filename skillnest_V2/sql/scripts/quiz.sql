@@ -233,3 +233,5 @@ CREATE TABLE auteur (
 
 
 select niveau, count(etat) as publie, round(avg(prix)) from courses where etat='publie' group by niveau having publie >=6  
+
+select statut, count(statut) as payye from commandes where statut = 'payee' group by serveur having payee >= 2 order by 

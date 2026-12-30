@@ -37,7 +37,7 @@ CREATE TABLE users (
     date_creat DATE DEFAULT (CURRENT_DATE)
 );
 
-
+    
 -- CREATE TABLE lessons (
 --     id INT PRIMARY KEY AUTO_INCREMENT,
 --     titre VARCHAR(100) NOT NULL,
